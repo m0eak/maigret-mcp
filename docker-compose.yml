@@ -11,7 +11,15 @@ services:
       MCP_PATH: /mcp
       MCP_STATELESS_HTTP: "true"
       MCP_JSON_RESPONSE: "true"
+      # Optional Bearer token to protect the MCP endpoint:
+      # MCP_AUTH_TOKEN: change-me
       MAIGRET_MCP_REPORTS_DIR: /app/reports
+      MAIGRET_MCP_MAX_CONCURRENCY: "2"
+      MAIGRET_MCP_PROCESS_TIMEOUT: "900"
+      # uid/gid that owns ./reports on the host. Set these to match the host
+      # user, otherwise the container cannot write run directories.
+      PUID: "1000"
+      PGID: "1000"
     volumes:
       - ./reports:/app/reports
 
@@ -25,6 +33,7 @@ services:
       dockerfile: Dockerfile
     image: maigret-mcp:local
     container_name: maigret-mcp-build
+    restart: unless-stopped
     ports:
       - "8000:8000"
     environment:
@@ -33,6 +42,12 @@ services:
       MCP_PATH: /mcp
       MCP_STATELESS_HTTP: "true"
       MCP_JSON_RESPONSE: "true"
+      # Optional Bearer token to protect the MCP endpoint:
+      # MCP_AUTH_TOKEN: change-me
       MAIGRET_MCP_REPORTS_DIR: /app/reports
+      MAIGRET_MCP_MAX_CONCURRENCY: "2"
+      MAIGRET_MCP_PROCESS_TIMEOUT: "900"
+      PUID: "1000"
+      PGID: "1000"
     volumes:
       - ./reports:/app/reports
