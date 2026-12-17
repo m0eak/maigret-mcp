@@ -8292,7 +8292,8 @@
                 "forum",
                 "tech",
                 "video"
-            ]
+            ],
+            "disabled": true
         },
         "jAlbum.net": {
             "regexCheck": "^[^\\.]+$",
@@ -10916,7 +10917,7 @@
             "checkType": "status_code",
             "alexaRank": 7331,
             "urlMain": "https://www.memrise.com/",
-            "url": "https://www.memrise.com/user/{username}/",
+            "url": "https://community-courses.memrise.com/user/{username}/",
             "usernameClaimed": "blue",
             "usernameUnclaimed": "noonewouldeverusethis7"
         },
@@ -19490,10 +19491,10 @@
             "alexaRank": 99620,
             "urlMain": "https://www.bigfooty.com/forum/",
             "usernameClaimed": "alex",
-            "usernameUnclaimed": "noonewouldeverusethis7"
+            "usernameUnclaimed": "noonewouldeverusethis7",
+            "disabled": true
         },
         "ForumHouse": {
-            "disabled": true,
             "protection": [
                 "ddos_guard_challenge"
             ],
@@ -21864,7 +21865,8 @@
                 "shopping",
                 "social"
             ],
-            "alexaRank": 379171
+            "alexaRank": 379171,
+            "disabled": true
         },
         "Loveplanet": {
             "disabled": true,
@@ -22165,7 +22167,6 @@
             "alexaRank": 239950
         },
         "justmj.ru": {
-            "disabled": true,
             "engine": "uCoz",
             "urlMain": "http://justmj.ru",
             "usernameUnclaimed": "noonewouldeverusethis7",
@@ -22270,8 +22271,7 @@
             "urlMain": "https://www.romanticcollection.ru",
             "url": "https://www.romanticcollection.ru/forum/search.php?keywords=&terms=all&author={username}",
             "usernameClaimed": "Prim@",
-            "usernameUnclaimed": "noonewouldeverusethis7",
-            "disabled": true
+            "usernameUnclaimed": "noonewouldeverusethis7"
         },
         "HSX": {
             "checkType": "message",
@@ -24585,7 +24585,6 @@
             "disabled": true
         },
         "rezzoclub.ru": {
-            "disabled": true,
             "engine": "uCoz",
             "urlMain": "http://rezzoclub.ru",
             "usernameClaimed": "alex",
@@ -25085,7 +25084,6 @@
             "usernameUnclaimed": "noonewouldeverusethis7"
         },
         "ruanekdot.ru": {
-            "disabled": true,
             "tags": [
                 "forum",
                 "ru"
@@ -30824,7 +30822,8 @@
             "urlMain": "https://www.holiday.ru",
             "url": "https://www.holiday.ru/ru/{username}",
             "usernameClaimed": "marina",
-            "usernameUnclaimed": "noonewouldeverusethis7"
+            "usernameUnclaimed": "noonewouldeverusethis7",
+            "disabled": true
         },
         "Honda": {
             "tags": [
@@ -32710,7 +32709,8 @@
             "urlMain": "http://radio-uchebnik.ru",
             "url": "http://radio-uchebnik.ru/forum/search.php?keywords=&terms=all&author={username}",
             "usernameClaimed": "sasha",
-            "usernameUnclaimed": "noonewouldeverusethis7"
+            "usernameUnclaimed": "noonewouldeverusethis7",
+            "disabled": true
         },
         "Radiomed": {
             "tags": [
@@ -38571,7 +38571,8 @@
                 "forum",
                 "ru",
                 "video"
-            ]
+            ],
+            "disabled": true
         },
         "lubuntu.ru": {
             "urlMain": "https://lubuntu.ru",
@@ -40877,7 +40878,8 @@
                 "discussion",
                 "education",
                 "wiki"
-            ]
+            ],
+            "disabled": true
         },
         "raymanpc.com": {
             "checkType": "status_code",
@@ -41129,7 +41131,8 @@
             "tags": [
                 "business",
                 "networking"
-            ]
+            ],
+            "disabled": true
         },
         "ubuntu-mate.community": {
             "checkType": "status_code",
@@ -44588,7 +44591,8 @@
             "usernameClaimed": "admin.kdorner",
             "usernameUnclaimed": "noonewouldeverusethis7",
             "url": "https://gitea.mdg-hamburg.de/{username}",
-            "checkType": "status_code"
+            "checkType": "status_code",
+            "disabled": true
         },
         "gitea.siberat.id": {
             "tags": [
@@ -46091,8 +46095,7 @@
             "urlMain": "https://skeptikon.fr",
             "usernameClaimed": "largumentarium",
             "usernameUnclaimed": "noonewouldeverusethis7",
-            "url": "https://skeptikon.fr/a/{username}",
-            "checkType": "status_code",
+            "engine": "PeerTube",
             "alexaRank": 73239
         },
         "f1-forum.fi": {
@@ -46602,7 +46605,10 @@
             "usernameClaimed": "bryanruby",
             "usernameUnclaimed": "noonewouldeverusethis7",
             "engine": "Mastodon",
-            "alexaRank": 127882
+            "alexaRank": 127882,
+            "errors": {
+                "<title>Site Maintenance</title>": "Site maintenance"
+            }
         },
         "masto.es": {
             "tags": [
@@ -52163,7 +52169,8 @@
             "usernameClaimed": "aserrin",
             "usernameUnclaimed": "noonewouldeverusethis7",
             "url": "https://forobolso.uy/foro/user/{username}",
-            "checkType": "status_code"
+            "checkType": "status_code",
+            "disabled": true
         },
         "foros.consultoria-sap.com": {
             "tags": [
@@ -52933,7 +52940,8 @@
             "urlMain": "https://forums.wdwmagic.com",
             "usernameClaimed": "DCLcruiser",
             "usernameUnclaimed": "noonewouldeverusethis7",
-            "engine": "XenForo"
+            "engine": "XenForo",
+            "disabled": true
         },
         "forums.woot.com": {
             "tags": [
@@ -56943,7 +56951,8 @@
             "urlMain": "https://wiki.owasp.org",
             "usernameClaimed": "Hblankenship",
             "usernameUnclaimed": "noonewouldeverusethis7",
-            "engine": "MediaWiki"
+            "engine": "MediaWiki",
+            "disabled": true
         },
         "wiki.p2pfoundation.net": {
             "urlSubpath": "/index.php",
@@ -67131,7 +67140,8 @@
             "usernameClaimed": "tom",
             "usernameUnclaimed": "noonewouldeverusethis7",
             "url": "https://forum.71squared.com/user/{username}",
-            "checkType": "status_code"
+            "checkType": "status_code",
+            "disabled": true
         },
         "forum.bome.com": {
             "tags": [
@@ -76482,7 +76492,8 @@
             "usernameUnclaimed": "noonewouldeverusethis7",
             "url": "https://www.lesarbres.fr/forum/memberlist.php?mode=viewprofile&un={username}",
             "checkType": "status_code",
-            "alexaRank": 663253
+            "alexaRank": 663253,
+            "disabled": true
         },
         "www.mendrulandia.es": {
             "tags": [
@@ -80010,7 +80021,8 @@
             "urlMain": "https://git.tomans.ru",
             "usernameClaimed": "Tomansru",
             "usernameUnclaimed": "noonewouldeverusethis7",
-            "engine": "Gitea"
+            "engine": "Gitea",
+            "disabled": true
         },
         "git.topi.wtf": {
             "tags": [
@@ -98565,7 +98577,8 @@
             "protection": [
                 "tls_fingerprint"
             ],
-            "alexaRank": 777999
+            "alexaRank": 777999,
+            "disabled": true
         },
         "wedjat.ru": {
             "tags": [
@@ -122663,7 +122676,8 @@
             "urlMain": "https://esoterikerforum.de",
             "usernameClaimed": "Ehemaliger_User",
             "usernameUnclaimed": "noonewouldeverusethis7",
-            "engine": "XenForo"
+            "engine": "XenForo",
+            "disabled": true
         },
         "et-alors.net/forum": {
             "tags": [
@@ -129449,7 +129463,8 @@
             "urlMain": "https://sofever.com",
             "usernameClaimed": "开开心心",
             "usernameUnclaimed": "noonewouldeverusethis7",
-            "engine": "Discourse"
+            "engine": "Discourse",
+            "disabled": true
         },
         "sitcp.bbtech.co.jp": {
             "tags": [
@@ -134790,7 +134805,13 @@
             "usernameClaimed": "SaleMT4SRV",
             "usernameUnclaimed": "noonewouldeverusethis7",
             "engine": "vBulletin",
-            "alexaRank": 402903
+            "alexaRank": 402903,
+            "headers": {
+                "Cookie": "vb_gate=1"
+            },
+            "errors": {
+                "Checking your browser": "Anti-bot challenge"
+            }
         },
         "mercedesg.com": {
             "tags": [
@@ -147523,7 +147544,13 @@
             "tags": [
                 "forum"
             ],
-            "alexaRank": 253362
+            "alexaRank": 253362,
+            "headers": {
+                "Cookie": "vb_gate=1"
+            },
+            "errors": {
+                "Checking your browser": "Anti-bot challenge"
+            }
         },
         "foro-ct2.camba.coop": {
             "engine": "Discourse",
@@ -161544,7 +161571,8 @@
             "usernameUnclaimed": "noonewouldeverusethis7",
             "tags": [
                 "forum"
-            ]
+            ],
+            "disabled": true
         },
         "barcs.co.uk": {
             "engine": "Invision",
@@ -170744,7 +170772,8 @@
             "engine": "DLE",
             "urlMain": "https://caritas.ge",
             "usernameClaimed": "admin",
-            "usernameUnclaimed": "noonewouldeverusethis7"
+            "usernameUnclaimed": "noonewouldeverusethis7",
+            "disabled": true
         },
         "cartoonsworld.vip": {
             "engine": "DLE",
@@ -179920,7 +179949,8 @@
             "usernameUnclaimed": "noonewouldeverusethis7",
             "tags": [
                 "coding"
-            ]
+            ],
+            "disabled": true
         },
         "git.convexsol.co": {
             "engine": "Gitea",
@@ -180889,7 +180919,8 @@
             "usernameUnclaimed": "noonewouldeverusethis7",
             "tags": [
                 "coding"
-            ]
+            ],
+            "disabled": true
         },
         "git.zmsite.top": {
             "engine": "Gitea",
@@ -180980,7 +181011,8 @@
             "usernameUnclaimed": "noonewouldeverusethis7",
             "tags": [
                 "coding"
-            ]
+            ],
+            "disabled": true
         },
         "gitea.beanshe.com": {
             "engine": "Gitea",
@@ -182476,7 +182508,8 @@
             "url": "https://www.pillowfort.social/{username}",
             "urlProbe": "https://www.pillowfort.social/{username}/json/?p=1",
             "usernameClaimed": "MissMoonified",
-            "usernameUnclaimed": "noonewouldeverusethis7"
+            "usernameUnclaimed": "noonewouldeverusethis7",
+            "disabled": true
         },
         "stats.fm": {
             "tags": [
@@ -195240,7 +195273,8 @@
             "usernameClaimed": "ethan.carter.trader",
             "usernameUnclaimed": "noonewouldeverusethis7",
             "url": "https://pipvero.com/profile/{username}",
-            "checkType": "status_code"
+            "checkType": "status_code",
+            "disabled": true
         },
         "pikespeaksports.us": {
             "tags": [
@@ -207433,7 +207467,8 @@
             "tags": [
                 "in",
                 "movies"
-            ]
+            ],
+            "disabled": true
         },
         "modworlds.com": {
             "urlMain": "https://modworlds.com",
@@ -307038,6 +307073,17 @@
             "usernameClaimed": "aladdddddinn",
             "usernameUnclaimed": "noonewouldeverusethis7",
             "url": "https://xn--80apaqd4ad2b.xn--p1ai/user/users.php?user={username}",
+            "checkType": "status_code"
+        },
+        "pixiv.me": {
+            "tags": [
+                "art",
+                "jp"
+            ],
+            "urlMain": "https://pixiv.me",
+            "usernameClaimed": "9210sukidesu",
+            "usernameUnclaimed": "noonewouldeverusethis7",
+            "url": "https://pixiv.me/{username}",
             "checkType": "status_code"
         }
     },
